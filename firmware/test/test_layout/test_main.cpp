@@ -33,6 +33,7 @@ static const Panel PANELS[] = {
     { "LCD-1.83",             240, 284, false },
     { "LCD-3.5-C",            320, 480, false },
     { "Xingzhi Cube",         284, 240, false },
+    { "JC4827W543",           480, 272, false },
 };
 
 struct Box { int x, y, w, h; };

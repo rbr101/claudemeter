@@ -83,7 +83,7 @@ class HardwareEnvsTest(unittest.TestCase):
         self.assertEqual(len(matrix), 3)
         boards = hardware_envs.presets()
         self.assertEqual(set(boards), set(make_manifest.DISPLAY_NAMES))
-        self.assertEqual(len(boards), 36)
+        self.assertEqual(len(boards), 37)
         self.assertEqual({chip for chip, _ in boards.values()}, set(merge_firmware.CHIP_IDS))
         for env in boards:
             folder = "diy_esp32" if env.startswith("diy_") else env
@@ -156,7 +156,7 @@ class SharedCatalogTest(unittest.TestCase):
         self.assertEqual(len({b["sha256"] for b in boards}), 3)
         self.assertEqual(len(list(self.dist.glob("shared_*.bin"))), 3)
         self.assertEqual(len(list(self.dist.glob("boot_*.bin"))), 9)
-        self.assertEqual(len(list(self.dist.glob("preset_*.bin"))), 36)
+        self.assertEqual(len(list(self.dist.glob("preset_*.bin"))), 37)
         offsets = {"4MB": 0x310000, "8MB": 0x670000, "16MB": 0xC90000, "32MB": 0x1910000}
         for b in boards:
             chip, env = b["chip"], b["env"]
@@ -178,9 +178,9 @@ class SharedCatalogTest(unittest.TestCase):
         boards = self.catalog()
         result = run("make_webtools_manifest.py", "--dist", str(self.dist))
         self.assertEqual(result.returncode, 0, result.stderr)
-        self.assertEqual(len(list(self.dist.glob("webtools-*.json"))), 33)
-        # The 4 MiB S3 layout is DIY only, so just eight prefixes need splitting.
-        self.assertEqual(len(list(self.dist.glob("*.part*.bin"))), 16)
+        self.assertEqual(len(list(self.dist.glob("webtools-*.json"))), 34)
+        # Every layout has a stock board, so all nine prefixes need splitting.
+        self.assertEqual(len(list(self.dist.glob("*.part*.bin"))), 18)
         for b in boards:
             path = self.dist / f"webtools-{b['env']}.json"
             if b["env"].startswith("diy_"):

@@ -72,6 +72,7 @@ PROFILES = (
     Profile("lcd183", 240, 284, ("Waveshare LCD-1.83",)),
     Profile("lcd35c", 320, 480, ("Waveshare LCD-3.5-C",), on_main=False),
     Profile("tdisplay", 170, 320, ("LilyGO T-Display S3",), touch=False),
+    Profile("jc4827", 480, 272, ("Guition JC4827W543",), buttons=0),
     Profile("lcd147", 320, 172, ("Waveshare LCD-1.47", "LCD-1.47 C6"), buttons=0),
     Profile("stick", 135, 240, ("M5StickS3",), touch=False),
     Profile("epaper", 200, 200, ("ePaper 1.54",), minimal=True, touch=False, mono=True),

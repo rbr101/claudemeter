@@ -20,6 +20,7 @@ PRESET(esp32c6, waveshare_epaper_154_c6, 16)
 
 #if CONFIG_IDF_TARGET_ESP32S3
 PRESET(esp32s3, diy_esp32s3, 4)
+PRESET(esp32s3, guition_jc4827w543, 4)
 PRESET(esp32s3, m5sticks3, 8)
 PRESET(esp32s3, sensecap_indicator_d1l, 8)
 PRESET(esp32s3, waveshare_amoled_132, 8)

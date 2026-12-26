@@ -35,6 +35,7 @@ DISPLAY_NAMES = {
     "waveshare_lcd_183": "Waveshare ESP32-S3 LCD 1.83\"",
     "waveshare_lcd_35_c": "Waveshare ESP32-S3 LCD 3.5\" C",
     "esp32_s3_4848s040": "Guition ESP32-S3 4848S040 (4\")",
+    "guition_jc4827w543": "Guition JC4827W543 (4.3\")",
     "waveshare_amoled_143": "Waveshare ESP32-S3 AMOLED 1.43\" (round)",
     "waveshare_amoled_132": "Waveshare ESP32-S3 AMOLED 1.32\" (round)",
     "waveshare_amoled_175c": "Waveshare ESP32-S3 AMOLED 1.75\" C (round)",
